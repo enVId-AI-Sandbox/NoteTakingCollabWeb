@@ -14,26 +14,26 @@
     "express": "^5.1.0",
     "jspdf": "^4.2.1",
     "katex": "^0.19.1",
-    "lucide-react": "^1.85.0",
+    "lucide-react": "^1.91.0",
     "mathlive": "^0.111.4",
     "next": "latest",
     "pdfjs-dist": "^6.5.438",
     "qrcode": "^1.5.4",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "sass": "^1.108.2",
-    "ws": "^8.18.2"
+    "sass": "^1.109.0",
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "@types/cors": "^2.8.18",
     "@types/express": "^5.0.2",
     "@types/katex": "^0.16.7",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/qrcode": "^1.5.5",
     "@types/react": "^19.1.6",
     "@types/react-dom": "^19.1.5",
     "@types/ws": "^8.18.1",
-    "tsx": "^4.19.4",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   }
 }
